@@ -6,7 +6,7 @@ const app = express();
 
 
 app.get('/',(req,res)=>{
-    res.send("JAY HOO ");
+    res.send("JAY Hooo");
 })
 
 app.get('/twitter',(req,res)=>{
